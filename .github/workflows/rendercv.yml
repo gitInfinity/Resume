@@ -2,16 +2,14 @@ name: Build CV
 
 on:
   push:
-    branches:
-      - main
-      - master
+    branches: [ main, master ]
+
+permissions:
+  contents: write
 
 jobs:
   render:
     runs-on: ubuntu-latest
-
-    permissions:
-      contents: write
 
     steps:
       - name: Checkout repository
@@ -27,7 +25,7 @@ jobs:
           python -m venv .venv
           source .venv/bin/activate
           pip install -U pip
-          pip install "rendercv[full]"
+          pip install rendercv
 
       - name: Build CV
         env:
@@ -36,15 +34,13 @@ jobs:
           source .venv/bin/activate
           rendercv render Muhammad_Rouhan_CV.yaml
 
-      - name: Publish latest CV
+      - name: Upload PDF as latest release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: latest
           name: Latest CV
           body: |
-            Automatically generated CV.
-            Updated from the latest commit on main.
+            Automatically generated from the latest commit.
           files: rendercv_output/*.pdf
-          prerelease: false
-          make_latest: true
           overwrite_files: true
+          make_latest: true
