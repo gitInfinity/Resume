@@ -1,0 +1,38 @@
+name: Build CV
+
+on:
+  push:
+    branches: [ main, master ]
+    tags: [ 'v*' ]          # run on every tag (e.g. v1.0)
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install RenderCV
+        run: |
+          python -m venv .venv
+          source .venv/bin/activate
+          pip install -U pip
+          pip install "rendercv[full]"
+
+      - name: Build CV
+        env:
+          RENDERCV_OUTPUT: rendercv_output
+        run: |
+          source .venv/bin/activate
+          rendercv render Muhammad_Rouhan_CV.yaml
+
+      - name: Upload PDF as release asset
+        if: startsWith(github.ref, 'refs/tags/')   # only on tags
+        uses: softprops/action-gh-release@v2
+        with:
+          files: rendercv_output/*.pdf

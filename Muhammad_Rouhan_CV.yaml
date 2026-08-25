@@ -1,0 +1,93 @@
+cv:
+  name: Muhammad Rouhan
+  location: Karachi, Pakistan
+  email: rouhancyber123@gmail.com
+  phone: "+92-324-325-5692"
+  social_networks:
+    - network: LinkedIn
+      username: mrouhan-aiml
+    - network: GitHub
+      username: gitinfinity
+  sections:
+    education:
+      - institution: FAST NUCES
+        area: Computer Science
+        degree: BS
+        start_date: 2022
+        end_date: 2026-08
+        location: Karachi, Pakistan
+        highlights:
+          - "Relevant Coursework: Artificial Intelligence, Information Retrieval, Deep Learning, Probability & Statistics, Database Design"
+
+    experience:
+      - company: FourMinds
+        position: Flutter Software Engineer Intern
+        start_date: 2025-06
+        end_date: 2025-09
+        location: Remote
+        highlights:
+          - "Built a Flutter notes and reminders application with real‑time Firebase sync, implementing offline‑first architecture with Provider state management and handling data conflict resolution across concurrent sessions."
+          - "Established Git‑based development workflows with feature‑branch strategy and structured commit discipline; delivered production‑ready code to a public GitHub repository."
+
+    projects:
+      - name: "AI Document Analyser -- RAG-Based Document Q&A Backend"
+        summary: "Python, FastAPI, Streamlit, Ollama, ChromaDB, PyMuPDF"
+        highlights:
+          - "Engineered a backend system that lets users upload PDF or text documents and ask natural‑language questions, reinforcing core API design, data pipeline, and database integration principles."
+          - "Built a FastAPI service that extracts text via PyMuPDF, chunks it with configurable overlap, generates local embeddings using Ollama (nomic‑embed‑text), and persists vectors in ChromaDB; a retrieval chain surfaces the most relevant chunks to an OpenRouter‑hosted LLM, returning grounded answers with source attribution."
+          - "Shipped working `/upload`, `/ask`, and `/documents` endpoints backed by SQLite metadata storage, with automatic ingestion on upload and a Streamlit chat interface for end‑to‑end querying of uploaded documents."
+
+      - name: "MedlinePlus Chatbot"
+        summary: "Python, LangChain, ChromaDB, Ollama, FastAPI, Streamlit"
+        highlights:
+          - "Built an end‑to‑end medical RAG pipeline with history‑aware query rewriting and HuggingFace cross‑encoder reranking, ensuring medical answers are grounded exclusively in 10 000+ MedlinePlus documents with strict guard‑rail enforcement preventing hallucination."
+          - "Engineered a concurrent Python ETL pipeline (BeautifulSoup, ThreadPoolExecutor) ingesting and parsing 10 000+ MedlinePlus pages; implemented selective HTML parsing removing navigation noise while preserving medical content density, achieving 94 %+ extraction fidelity."
+          - "Deployed FastAPI backend and Streamlit frontend with nomic‑embed‑text embeddings stored in ChromaDB; implemented system‑prompt constraints forcing the LLM to retrieve context only, with word‑by‑word streaming for real‑time chat UX and full source attribution."
+
+    skills:
+      - label: Languages
+        details: Python, Dart, C++, SQL
+      - label: AI & Systems Engineering
+        details: Agentic Systems, Meta‑Agents, Retrieval‑Augmented Generation (RAG), LLM Orchestration, Multi‑Agent Coordination, Vector Search Optimization, Prompt Engineering, Hallucination Mitigation
+      - label: Frameworks & Libraries
+        details: CrewAI, LangChain, LlamaIndex, FastAPI, PyTorch, TensorFlow, Keras, Flutter, React
+      - label: Infrastructure & Tools
+        details: Ollama, ChromaDB, Qdrant, REST APIs, Streamlit, Async Python, BeautifulSoup, Firebase, Docker, Git
+
+design:
+  theme: sb2nov
+  page:
+    size: us-letter          # ← allowed enum value (a4, a5, us-letter, us-executive)
+    top_margin: 0.5in
+    bottom_margin: 0.5in
+    left_margin: 0.5in
+    right_margin: 0.5in
+    # NOTE: `show_page_numbering` is **not** part of the schema → removed
+  # The `colors` block accepts only the `body` key. `text` and `primary`
+  # are not defined in the schema, so they have been removed.
+  # If you want to change the body colour, set it here:
+  # colors:
+  #   body: rgb(0, 0, 0)
+  section_titles:
+    type: with_full_line
+    line_thickness: 0.5pt
+
+locale:
+  language: english
+
+settings:
+  current_date: today
+  render_command:
+    output_folder: rendercv_output
+    pdf_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.pdf
+    typst_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.typ
+    markdown_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.md
+    html_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.html
+    png_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.png
+    dont_generate_markdown: false
+    dont_generate_html: false
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: false
+  bold_keywords: []
+  pdf_title: NAME - CV
