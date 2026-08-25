@@ -26,7 +26,7 @@ cv:
         end_date: 2025-09
         location: Remote
         highlights:
-          - "Built a Flutter notes and reminders application with real‑time Firebase sync, implementing offline‑first architecture with Provider state management and handling data conflict resolution across concurrent sessions."
+          - "Built Flutter notes and reminders application with real‑time Firebase sync, implementing offline‑first architecture with Provider state management and handling data conflict resolution across concurrent sessions."
           - "Established Git‑based development workflows with feature‑branch strategy and structured commit discipline; delivered production‑ready code to a public GitHub repository."
 
     projects:
