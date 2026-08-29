@@ -17,7 +17,7 @@ cv:
         end_date: 2026-08
         location: Karachi, Pakistan
         highlights:
-          - "Relevant Coursework: Artificial Intelligence, Information Retrieval, Deep Learning, Probability & Statistics, Database Design"
+          - "Relevant Coursework: Data Structures & Algorithms, Database Systems, Operating Systems, Computer Networks, Software Engineering, Software Testing, DevOps, Distributed Computing, Generative AI"
 
     experience:
       - company: FourMinds
@@ -26,33 +26,35 @@ cv:
         end_date: 2025-09
         location: Remote
         highlights:
-          - "Built Flutter notes and reminders application with real‑time Firebase sync, implementing offline‑first architecture with Provider state management and handling data conflict resolution across concurrent sessions."
-          - "Established Git‑based development workflows with feature‑branch strategy and structured commit discipline; delivered production‑ready code to a public GitHub repository."
+          - "Developed a Flutter notes and reminders application with real-time Firebase synchronization and offline-first state management using Provider."
+          - "Implemented conflict handling for concurrent sessions and organized application state and data-access logic into maintainable components."
 
     projects:
-      - name: "AI Document Analyser -- RAG-Based Document Q&A Backend"
+      - name: "[FileChat -- Document Ingestion and Search API](https://github.com/gitInfinity/FileChat)"
         summary: "Python, FastAPI, Streamlit, Ollama, ChromaDB, PyMuPDF"
         highlights:
-          - "Engineered a backend system that lets users upload PDF or text documents and ask natural‑language questions, reinforcing core API design, data pipeline, and database integration principles."
-          - "Built a FastAPI service that extracts text via PyMuPDF, chunks it with configurable overlap, generates local embeddings using Ollama (nomic‑embed‑text), and persists vectors in ChromaDB; a retrieval chain surfaces the most relevant chunks to an OpenRouter‑hosted LLM, returning grounded answers with source attribution."
-          - "Shipped working `/upload`, `/ask`, and `/documents` endpoints backed by SQLite metadata storage, with automatic ingestion on upload and a Streamlit chat interface for end‑to‑end querying of uploaded documents."
+          - "Developed a document-processing API supporting file ingestion, persistent metadata storage, semantic retrieval, and source-grounded question answering."
+          - "Built `/upload`, `/ask`, and `/documents` endpoints with FastAPI; extracted and chunked content using PyMuPDF, stored metadata in SQLite, and persisted Ollama embeddings in ChromaDB."
+          - "Integrated an OpenRouter-hosted LLM and returned retrieved source passages alongside generated answers through a Streamlit client."
 
-      - name: "MedlinePlus Chatbot"
+      - name: "[MedlineAI -- Medical Knowledge Retrieval System](https://github.com/gitInfinity/MedlineAI)"
         summary: "Python, LangChain, ChromaDB, Ollama, FastAPI, Streamlit"
         highlights:
-          - "Built an end‑to‑end medical RAG pipeline with history‑aware query rewriting and HuggingFace cross‑encoder reranking, ensuring medical answers are grounded exclusively in 10 000+ MedlinePlus documents with strict guard‑rail enforcement preventing hallucination."
-          - "Engineered a concurrent Python ETL pipeline (BeautifulSoup, ThreadPoolExecutor) ingesting and parsing 10 000+ MedlinePlus pages; implemented selective HTML parsing removing navigation noise while preserving medical content density, achieving 94 %+ extraction fidelity."
-          - "Deployed FastAPI backend and Streamlit frontend with nomic‑embed‑text embeddings stored in ChromaDB; implemented system‑prompt constraints forcing the LLM to retrieve context only, with word‑by‑word streaming for real‑time chat UX and full source attribution."
+          - "Designed a concurrent ETL pipeline using BeautifulSoup and ThreadPoolExecutor to ingest and normalize more than 10,000 MedlinePlus pages, achieving 94%+ extraction fidelity."
+          - "Built a medical retrieval pipeline with history-aware query rewriting and Hugging Face cross-encoder reranking; restricted responses to retrieved context and returned source references for verification."
+          - "Developed a FastAPI backend and Streamlit client with ChromaDB vector storage, local Ollama embeddings, and word-by-word response streaming."
 
     skills:
-      - label: Languages
-        details: Python, Dart, C++, SQL
-      - label: AI & Systems Engineering
-        details: Agentic Systems, Meta‑Agents, Retrieval‑Augmented Generation (RAG), LLM Orchestration, Multi‑Agent Coordination, Vector Search Optimization, Prompt Engineering, Hallucination Mitigation
-      - label: Frameworks & Libraries
-        details: CrewAI, LangChain, LlamaIndex, FastAPI, PyTorch, TensorFlow, Keras, Flutter, React
-      - label: Infrastructure & Tools
-        details: Ollama, ChromaDB, Qdrant, REST APIs, Streamlit, Async Python, BeautifulSoup, Firebase, Docker, Git
+      - label: Backend
+        details: Python, FastAPI, REST APIs, Async Python, SQL, SQLite
+      - label: Databases & Data
+        details: Firebase, ChromaDB, Qdrant, Data Modeling, Vector Search
+      - label: AI & Machine Learning
+        details: RAG, LangChain, LlamaIndex, Ollama, PyTorch, TensorFlow, Keras
+      - label: Additional Languages & Frameworks
+        details: C++, Dart, Flutter, React, Streamlit
+      - label: Tools
+        details: Docker, Git, BeautifulSoup
 
 design:
   theme: sb2nov
@@ -62,6 +64,8 @@ design:
     bottom_margin: 0.5in
     left_margin: 0.5in
     right_margin: 0.5in
+    show_footer: false
+    show_top_note: false
     # NOTE: `show_page_numbering` is **not** part of the schema → removed
   # The `colors` block accepts only the `body` key. `text` and `primary`
   # are not defined in the schema, so they have been removed.
