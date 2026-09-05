@@ -38,11 +38,12 @@ cv:
           - "Integrated an OpenRouter-hosted LLM and returned retrieved source passages alongside generated answers through a Streamlit client."
 
       - name: "[MedlineAI -- Medical Knowledge Retrieval System](https://github.com/gitInfinity/MedlineAI)"
-        summary: "Python, LangChain, ChromaDB, Ollama, FastAPI, Streamlit"
+        summary: "Python, LangChain, LangSmith, ChromaDB, Ollama, FastAPI, Streamlit"
         highlights:
-          - "Designed a concurrent ETL pipeline using BeautifulSoup and ThreadPoolExecutor to ingest and normalize more than 10,000 MedlinePlus pages, achieving 94%+ extraction fidelity."
-          - "Built a medical retrieval pipeline with history-aware query rewriting and Hugging Face cross-encoder reranking; restricted responses to retrieved context and returned source references for verification."
-          - "Developed a FastAPI backend and Streamlit client with ChromaDB vector storage, local Ollama embeddings, and word-by-word response streaming."
+          - "Built a MedlinePlus ingestion pipeline with BeautifulSoup and LangChain to extract, clean, chunk, embed, and persist medical content in ChromaDB using Ollama embeddings."
+          - "Implemented conversational RAG with history-aware query rewriting and CrossEncoder reranking, retrieving 8 candidate chunks and reranking the top 5 before grounded response generation."
+          - "Added medical-safety and abstention guardrails and integrated LangSmith experiments against a curated 54-case evaluation dataset covering factual accuracy, diagnosis, medication safety, emergencies, and ambiguous queries."
+    
 
     skills:
       - label: Backend
