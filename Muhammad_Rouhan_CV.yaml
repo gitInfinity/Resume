@@ -3,11 +3,13 @@ cv:
   location: Karachi, Pakistan
   email: rouhancyber123@gmail.com
   phone: "+92-324-325-5692"
+
   social_networks:
     - network: LinkedIn
       username: mrouhan-aiml
     - network: GitHub
       username: gitinfinity
+
   sections:
     education:
       - institution: FAST NUCES
@@ -16,8 +18,6 @@ cv:
         start_date: 2022
         end_date: 2026-08
         location: Karachi, Pakistan
-        highlights:
-          - "Relevant Coursework: Data Structures & Algorithms, Database Systems, Operating Systems, Computer Networks, Software Engineering, Software Testing, DevOps, Distributed Computing, Generative AI"
 
     experience:
       - company: FourMinds
@@ -27,55 +27,49 @@ cv:
         location: Remote
         highlights:
           - "Developed a Flutter notes and reminders application with real-time Firebase synchronization and offline-first state management using Provider."
-          - "Implemented conflict handling for concurrent sessions and organized application state and data-access logic into maintainable components."
+          - "Implemented concurrent-session conflict handling and separated application state, business logic, and data-access concerns into maintainable components."
 
     projects:
-      - name: "[FileChat -- Document Ingestion and Search API](https://github.com/gitInfinity/FileChat)"
-        summary: "Python, FastAPI, Streamlit, Ollama, ChromaDB, PyMuPDF"
-        highlights:
-          - "Developed a document-processing API supporting file ingestion, persistent metadata storage, semantic retrieval, and source-grounded question answering."
-          - "Built `/upload`, `/ask`, and `/documents` endpoints with FastAPI; extracted and chunked content using PyMuPDF, stored metadata in SQLite, and persisted Ollama embeddings in ChromaDB."
-          - "Integrated an OpenRouter-hosted LLM and returned retrieved source passages alongside generated answers through a Streamlit client."
-
       - name: "[MedlineAI -- Medical Knowledge Retrieval System](https://github.com/gitInfinity/MedlineAI)"
         summary: "Python, LangChain, LangSmith, ChromaDB, Ollama, FastAPI, Streamlit"
         highlights:
           - "Built a MedlinePlus ingestion pipeline with BeautifulSoup and LangChain to extract, clean, chunk, embed, and persist medical content in ChromaDB using Ollama embeddings."
           - "Implemented conversational RAG with history-aware query rewriting and CrossEncoder reranking, retrieving 8 candidate chunks and reranking the top 5 before grounded response generation."
-          - "Added medical-safety and abstention guardrails and integrated LangSmith experiments against a curated 54-case evaluation dataset covering factual accuracy, diagnosis, medication safety, emergencies, and ambiguous queries."
-    
+          - "Added medical-safety and abstention guardrails and evaluated the RAG pipeline with LangSmith against a curated 54-case dataset covering factual accuracy, diagnosis, medication safety, emergencies, and ambiguous queries."
+
+      - name: "[FileChat -- Document Ingestion and Search API](https://github.com/gitInfinity/FileChat)"
+        summary: "Python, FastAPI, ChromaDB, Ollama, SQLite, PyMuPDF, Streamlit"
+        highlights:
+          - "Built a FastAPI document-processing backend for file ingestion, metadata persistence, semantic retrieval, and retrieval-augmented generation using SQLite and ChromaDB."
+          - "Implemented PDF and text extraction with PyMuPDF, recursive chunking, Ollama embeddings, and persistent vector storage for document-scoped semantic search."
+          - "Integrated an OpenRouter-hosted LLM behind the `/ask` workflow, returning generated answers with retrieved source passages through REST endpoints and a Streamlit client."
 
     skills:
+      - label: AI Engineering
+        details: RAG, LangChain, LangSmith, Ollama, ChromaDB, Vector Search
+
       - label: Backend
-        details: Python, FastAPI, REST APIs, Async Python, SQL, SQLite
-      - label: Databases & Data
-        details: Firebase, ChromaDB, Qdrant, Data Modeling, Vector Search
-      - label: AI & Machine Learning
-        details: RAG, LangChain, LlamaIndex, Ollama, PyTorch, TensorFlow, Keras
-      - label: Additional Languages & Frameworks
-        details: C++, Dart, Flutter, React, Streamlit
+        details: Python, FastAPI, REST APIs, SQL, SQLite
+
       - label: Tools
-        details: Docker, Git, BeautifulSoup
+        details: Docker, Git, BeautifulSoup, Streamlit
 
 design:
   theme: sb2nov
+
   page:
-    size: us-letter          # ← allowed enum value (a4, a5, us-letter, us-executive)
+    size: us-letter
     top_margin: 0.5in
     bottom_margin: 0.5in
     left_margin: 0.5in
     right_margin: 0.5in
     show_footer: false
     show_top_note: false
-    # NOTE: `show_page_numbering` is **not** part of the schema → removed
-  # The `colors` block accepts only the `body` key. `text` and `primary`
-  # are not defined in the schema, so they have been removed.
-  # If you want to change the body colour, set it here:
-  # colors:
-  #   body: rgb(0, 0, 0)
+
   section_titles:
     type: with_full_line
     line_thickness: 0.5pt
+
   header:
     connections:
       phone_number_format: international
@@ -84,6 +78,7 @@ design:
       display_urls_instead_of_usernames: true
       separator: •
       space_between_connections: 0.5cm
+
     alignment: center
     photo_width: 3.5cm
     photo_position: left
@@ -98,6 +93,7 @@ locale:
 
 settings:
   current_date: today
+
   render_command:
     output_folder: rendercv_output
     pdf_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.pdf
@@ -110,5 +106,6 @@ settings:
     dont_generate_typst: false
     dont_generate_pdf: false
     dont_generate_png: false
+
   bold_keywords: []
   pdf_title: NAME - CV
