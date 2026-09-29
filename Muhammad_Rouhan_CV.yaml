@@ -26,9 +26,9 @@ cv:
         end_date: 2026-09
         location: Remote
         highlights:
-          - "Completed a backend engineering internship focused on AI observability, metering, quota enforcement, and tenant-aware billing for LLM usage."
-          - "Built the final capstone project: an LLM monitoring and billing system that tracked tenant API calls and token usage, enforced per-tenant quotas, and computed 30-day cost rollups for AI requests."
-          - "Implemented PostgreSQL-backed usage tracking, bearer API-key authentication, idempotent request handling, and Stripe sandbox subscription synchronization for Free-to-Pro upgrades."
+          - "Completed weekly backend engineering assignments covering RESTful API design, relational database schema design, authentication and authorization, and core server-side development principles."
+          - "Built the final capstone project: an LLM usage-monitoring and billing system that tracked tenant API calls and token consumption, enforced per-tenant rate limiting and usage quotas, and computed 30-day cost rollups for AI requests."
+          - "Designed and implemented a PostgreSQL-backed usage-tracking data layer, Bearer API-key authentication, idempotent request handling for reliable API operations, and Stripe sandbox subscription lifecycle management (webhooks, plan upgrades, billing synchronization) for Free-to-Pro tier transitions."
 
       - company: FourMinds
         position: Flutter Software Engineer Intern
@@ -36,33 +36,36 @@ cv:
         end_date: 2025-09
         location: Remote
         highlights:
-          - "Developed a Flutter notes and reminders application with real-time Firebase synchronization and offline-first state management using Provider."
-          - "Implemented concurrent-session conflict handling and separated application state, business logic, and data-access concerns into maintainable components."
+          - "Developed a Flutter notes and reminders application with real-time Firebase synchronization, RESTful data sync, and offline-first state management using Provider."
+          - "Implemented concurrent-session conflict resolution and separated application state, business logic, and data-access layers into maintainable, testable components."
 
     projects:
       - name: "[MedlineAI -- Medical Knowledge Retrieval System](https://github.com/gitInfinity/MedlineAI)"
         summary: "Python, LangChain, LangSmith, ChromaDB, Ollama, FastAPI, Streamlit"
         highlights:
-          - "Built a MedlinePlus ingestion pipeline with BeautifulSoup and LangChain to extract, clean, chunk, embed, and persist medical content in ChromaDB using Ollama embeddings."
-          - "Implemented conversational RAG with history-aware query rewriting and CrossEncoder reranking, retrieving 8 candidate chunks and reranking the top 5 before grounded response generation."
-          - "Added medical-safety and abstention guardrails and evaluated the RAG pipeline with LangSmith against a curated 54-case dataset covering factual accuracy, diagnosis, medication safety, emergencies, and ambiguous queries."
+          - "Designed and built a backend ingestion pipeline (BeautifulSoup, LangChain) to extract, clean, chunk, embed, and persist medical content in a ChromaDB vector database using Ollama embeddings."
+          - "Implemented a conversational RAG API with history-aware query rewriting and CrossEncoder reranking, retrieving 8 candidate chunks and reranking the top 5 before grounded response generation via server-side orchestration."
+          - "Added medical-safety and abstention guardrails and evaluated the retrieval pipeline with LangSmith against a curated 54-case test suite covering factual accuracy, diagnosis, medication safety, emergencies, and ambiguous queries."
 
       - name: "[FileChat -- Document Ingestion and Search API](https://github.com/gitInfinity/FileChat)"
         summary: "Python, FastAPI, ChromaDB, Ollama, SQLite, PyMuPDF, Streamlit"
         highlights:
-          - "Built a FastAPI document-processing backend for file ingestion, metadata persistence, semantic retrieval, and retrieval-augmented generation using SQLite and ChromaDB."
-          - "Implemented PDF and text extraction with PyMuPDF, recursive chunking, Ollama embeddings, and persistent vector storage for document-scoped semantic search."
-          - "Integrated an OpenRouter-hosted LLM behind the `/ask` workflow, returning generated answers with retrieved source passages through REST endpoints and a Streamlit client."
+          - "Built a FastAPI backend service for file ingestion, relational metadata persistence, and semantic retrieval, exposing RESTful endpoints backed by SQLite and a ChromaDB vector store."
+          - "Implemented server-side PDF and text extraction with PyMuPDF, recursive document chunking, Ollama embeddings, and persistent vector storage for document-scoped semantic search."
+          - "Integrated an OpenRouter-hosted LLM behind a REST `/ask` endpoint, returning structured JSON responses with generated answers and retrieved source passages, consumed by a Streamlit client."
 
     skills:
+      - label: Backend Engineering
+        details: RESTful API Design, FastAPI, Python, Authentication & Authorization (API Keys, Bearer Tokens), Rate Limiting, Idempotent Request Handling, Microservice-style Service Design
+
+      - label: Databases
+        details: PostgreSQL, SQL, SQLite, Relational Database Schema Design, Vector Databases (ChromaDB)
+
       - label: AI Engineering
-        details: RAG, LangChain, LangSmith, Ollama, ChromaDB, Vector Search
+        details: RAG, LangChain, LangSmith, Ollama, Vector Search, LLM Orchestration
 
-      - label: Backend
-        details: Python, FastAPI, REST APIs, SQL, SQLite
-
-      - label: Tools
-        details: Docker, Git, BeautifulSoup, Streamlit
+      - label: Tools & Integrations
+        details: Docker, Git, Stripe API Integration, Webhooks, BeautifulSoup, Streamlit
 
 design:
   theme: sb2nov
