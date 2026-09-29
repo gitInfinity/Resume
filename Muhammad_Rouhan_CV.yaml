@@ -20,6 +20,16 @@ cv:
         location: Karachi, Pakistan
 
     experience:
+      - company: FlyRank
+        position: AI Backend Engineering Intern
+        start_date: 2026-07
+        end_date: 2026-09
+        location: Remote
+        highlights:
+          - "Completed a backend engineering internship focused on AI observability, metering, quota enforcement, and tenant-aware billing for LLM usage."
+          - "Built the final capstone project: an LLM monitoring and billing system that tracked tenant API calls and token usage, enforced per-tenant quotas, and computed 30-day cost rollups for AI requests."
+          - "Implemented PostgreSQL-backed usage tracking, bearer API-key authentication, idempotent request handling, and Stripe sandbox subscription synchronization for Free-to-Pro upgrades."
+
       - company: FourMinds
         position: Flutter Software Engineer Intern
         start_date: 2025-06
