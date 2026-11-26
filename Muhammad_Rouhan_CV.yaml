@@ -20,15 +20,23 @@ cv:
         location: Karachi, Pakistan
 
     experience:
+      - company: Lime Software Logics
+        position: Product Development Intern (AI Automation)
+        start_date: 2026-10
+        end_date: present
+        highlights:
+          - "Own a FastAPI/PostgreSQL RAG chat backend with hybrid retrieval over GoHighLevel product and agency knowledge bases: built an intent classifier with per-source retrieval, pinned-chunk follow-up context, and per-conversation locks that cut lock wait for unrelated conversations from several seconds to near zero."
+          - "Added grounding rules, retrieval-drift fixes, and an LLM-as-judge evaluation harness scoring recall, precision, and faithfulness; built a Sneak Peek agent that turns a prospect intake form into a branded one-page PDF with evidence-cited facts."
+          - "Improved the GHL Agency Hub site (SEO fixes, about one-third less mobile data, 6 new service pages) and built a Claude Cowork skills pipeline that writes and humanizes blog posts."
+
       - company: FlyRank
         position: AI Backend Engineering Intern
         start_date: 2026-07
         end_date: 2026-09
         location: Remote
         highlights:
-          - "Completed weekly backend engineering assignments covering RESTful API design, relational database schema design, authentication and authorization, and core server-side development principles."
-          - "Built the final capstone project: an LLM usage-monitoring and billing system that tracked tenant API calls and token consumption, enforced per-tenant rate limiting and usage quotas, and computed 30-day cost rollups for AI requests."
-          - "Designed and implemented a PostgreSQL-backed usage-tracking data layer, Bearer API-key authentication, idempotent request handling for reliable API operations, and Stripe sandbox subscription lifecycle management (webhooks, plan upgrades, billing synchronization) for Free-to-Pro tier transitions."
+          - "Completed weekly backend assignments covering REST API design, relational schema design, authentication and authorization, and core server-side principles."
+          - "Built an LLM usage-monitoring and billing capstone: per-tenant API and token tracking, usage quotas, 30-day cost rollups, and a PostgreSQL data layer."
 
       - company: FourMinds
         position: Flutter Software Engineer Intern
@@ -36,44 +44,51 @@ cv:
         end_date: 2025-09
         location: Remote
         highlights:
-          - "Developed a Flutter notes and reminders application with real-time Firebase synchronization, RESTful data sync, and offline-first state management using Provider."
-          - "Implemented concurrent-session conflict resolution and separated application state, business logic, and data-access layers into maintainable, testable components."
+          - "Developed a Flutter notes and reminders app with real-time Firebase sync, RESTful data sync, and offline-first state management using Provider."
+          - "Implemented concurrent-session conflict resolution and separated state, business logic, and data-access layers into testable components."
 
     projects:
       - name: "[MedlineAI -- Medical Knowledge Retrieval System](https://github.com/gitInfinity/MedlineAI)"
         summary: "Python, LangChain, LangSmith, ChromaDB, Ollama, FastAPI, Streamlit"
         highlights:
-          - "Designed and built a backend ingestion pipeline (BeautifulSoup, LangChain) to extract, clean, chunk, embed, and persist medical content in a ChromaDB vector database using Ollama embeddings."
-          - "Implemented a conversational RAG API with history-aware query rewriting and CrossEncoder reranking, retrieving 8 candidate chunks and reranking the top 5 before grounded response generation via server-side orchestration."
-          - "Added medical-safety and abstention guardrails and evaluated the retrieval pipeline with LangSmith against a curated 54-case test suite covering factual accuracy, diagnosis, medication safety, emergencies, and ambiguous queries."
+          - "Built an ingestion pipeline (BeautifulSoup, LangChain) that extracts, cleans, chunks, and embeds medical content into ChromaDB using Ollama embeddings."
+          - "Implemented a conversational RAG API with history-aware query rewriting and CrossEncoder reranking (8 candidates, top 5) before grounded generation."
+          - "Added medical-safety and abstention guardrails; evaluated with LangSmith on a 54-case test suite covering accuracy, diagnosis, medication safety, emergencies, and ambiguous queries."
 
       - name: "[FileChat -- Document Ingestion and Search API](https://github.com/gitInfinity/FileChat)"
         summary: "Python, FastAPI, ChromaDB, Ollama, SQLite, PyMuPDF, Streamlit"
         highlights:
-          - "Built a FastAPI backend service for file ingestion, relational metadata persistence, and semantic retrieval, exposing RESTful endpoints backed by SQLite and a ChromaDB vector store."
-          - "Implemented server-side PDF and text extraction with PyMuPDF, recursive document chunking, Ollama embeddings, and persistent vector storage for document-scoped semantic search."
-          - "Integrated an OpenRouter-hosted LLM behind a REST `/ask` endpoint, returning structured JSON responses with generated answers and retrieved source passages, consumed by a Streamlit client."
+          - "Built a FastAPI service for file ingestion, metadata persistence, and semantic retrieval with REST endpoints over SQLite and ChromaDB."
+          - "Implemented PyMuPDF text extraction, recursive chunking, Ollama embeddings, and document-scoped search; integrated an OpenRouter LLM behind a REST /ask endpoint returning structured JSON answers with source passages for a Streamlit client."
 
     skills:
       - label: Backend Engineering
-        details: RESTful API Design, FastAPI, Python, Authentication & Authorization (API Keys, Bearer Tokens), Rate Limiting, Idempotent Request Handling, Microservice-style Service Design
+        details: REST API Design, FastAPI, Python
 
       - label: Databases
-        details: PostgreSQL, SQL, SQLite, Relational Database Schema Design, Vector Databases (ChromaDB)
+        details: PostgreSQL, SQL, SQLite, Schema Design, Vector Databases (ChromaDB)
 
       - label: AI Engineering
-        details: RAG, LangChain, LangSmith, Ollama, Vector Search, LLM Orchestration
+        details: RAG, Hybrid Retrieval, RAG Evaluation, LangChain, LangSmith, Ollama, LLM Orchestration, Prompt Engineering
 
       - label: Tools & Integrations
-        details: Docker, Git, Stripe API Integration, Webhooks, BeautifulSoup, Streamlit
+        details: Docker, Git, n8n, BeautifulSoup, Streamlit
 
 design:
   theme: sb2nov
 
+  typography:
+    line_spacing: 0.5em
+    font_size:
+      body: 9.5pt
+
+  sections:
+    space_between_regular_entries: 0.8em
+
   page:
     size: us-letter
-    top_margin: 0.5in
-    bottom_margin: 0.5in
+    top_margin: 0.4in
+    bottom_margin: 0.4in
     left_margin: 0.5in
     right_margin: 0.5in
     show_footer: false
@@ -82,6 +97,8 @@ design:
   section_titles:
     type: with_full_line
     line_thickness: 0.5pt
+    space_above: 0.5cm
+    space_below: 0.2cm
 
   header:
     connections:
@@ -97,9 +114,9 @@ design:
     photo_position: left
     photo_space_left: 0.4cm
     photo_space_right: 0.4cm
-    space_below_name: 0.7cm
-    space_below_headline: 0.7cm
-    space_below_connections: 0.7cm
+    space_below_name: 0.4cm
+    space_below_headline: 0.4cm
+    space_below_connections: 0.4cm
 
 locale:
   language: english
