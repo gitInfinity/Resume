@@ -23,11 +23,12 @@ cv:
       - company: Lime Software Logics
         position: Product Development Intern (AI Automation)
         start_date: 2026-10
-        end_date: present
+        end_date: 2026-12
         highlights:
-          - "Own a FastAPI/PostgreSQL RAG chat backend with hybrid retrieval over GoHighLevel product and agency knowledge bases: built an intent classifier with per-source retrieval, pinned-chunk follow-up context, and per-conversation locks that cut lock wait for unrelated conversations from several seconds to near zero."
-          - "Added grounding rules, retrieval-drift fixes, and an LLM-as-judge evaluation harness scoring recall, precision, and faithfulness; built a Sneak Peek agent that turns a prospect intake form into a branded one-page PDF with evidence-cited facts."
-          - "Improved the GHL Agency Hub site (SEO fixes, about one-third less mobile data, 6 new service pages) and built a Claude Cowork skills pipeline that writes and humanizes blog posts."
+          - "Owned a FastAPI/PostgreSQL RAG chat backend with hybrid retrieval over GoHighLevel product and agency knowledge bases: built an intent classifier with per-source retrieval, pinned-chunk follow-up context, and per-conversation locks that cut lock wait for unrelated conversations from several seconds to near zero."
+          - "Added grounding rules, retrieval-drift fixes, and an LLM-as-judge evaluation harness scoring recall, precision, and faithfulness; built a Sneak Peek agent that turned a prospect intake form into a branded one-page PDF with evidence-cited facts."
+          - "Improved the GHL Agency Hub site (SEO fixes, about one-third less mobile data, 6 new service pages) and built a Claude Cowork skills pipeline that wrote and humanized blog posts."
+          - "Built a motion-deghosting stage for an HDR photo pipeline (7-exposure brackets, MEF-Net, UltraFusion): a reference-frame deghoster with a multi-signal motion mask removed about 95% of ghosting; SAM segment voting and a sky gate for drifting clouds then cut the motion mask from 18.7% to 15.0% while keeping cloud detail."
 
       - company: FlyRank
         position: AI Backend Engineering Intern
@@ -69,7 +70,7 @@ cv:
         details: PostgreSQL, SQL, SQLite, Schema Design, Vector Databases (ChromaDB)
 
       - label: AI Engineering
-        details: RAG, Hybrid Retrieval, RAG Evaluation, LangChain, LangSmith, Ollama, LLM Orchestration, Prompt Engineering
+        details: RAG, Hybrid Retrieval, RAG Evaluation, LangChain, LangSmith, Ollama, LLM Orchestration, Prompt Engineering, Computer Vision, HDR Imaging, SAM
 
       - label: Tools & Integrations
         details: Docker, Git, n8n, BeautifulSoup, Streamlit
@@ -134,8 +135,8 @@ settings:
     dont_generate_markdown: false
     dont_generate_html: false
     dont_generate_typst: false
-    dont_generate_pdf: false
     dont_generate_png: false
+    dont_generate_pdf: false
 
   bold_keywords: []
   pdf_title: NAME - CV
