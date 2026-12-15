@@ -62,6 +62,10 @@ cv:
           - "Built a FastAPI service for file ingestion, metadata persistence, and semantic retrieval with REST endpoints over SQLite and ChromaDB."
           - "Implemented PyMuPDF text extraction, recursive chunking, Ollama embeddings, and document-scoped search; integrated an OpenRouter LLM behind a REST /ask endpoint returning structured JSON answers with source passages for a Streamlit client."
 
+    awards:
+      - label: Runner-up, NASA Space Apps Challenge Karachi (Nov 2026)
+        details: "Team Crop-Watch, *Field Shift: Adapting Farms with NASA Data* challenge ([Live Demo](https://crop-watch-ai.vercel.app/)). A web app that helps farmers in Pakistan compare crop rotations on soil health, water use, income, and climate risk using NASA weather data."
+
     skills:
       - label: Backend Engineering
         details: REST API Design, FastAPI, Python
@@ -79,7 +83,7 @@ design:
   theme: sb2nov
 
   typography:
-    line_spacing: 0.5em
+    line_spacing: 0.45em
     font_size:
       body: 9.5pt
 
@@ -98,7 +102,7 @@ design:
   section_titles:
     type: with_full_line
     line_thickness: 0.5pt
-    space_above: 0.5cm
+    space_above: 0.3cm
     space_below: 0.2cm
 
   header:
@@ -115,9 +119,9 @@ design:
     photo_position: left
     photo_space_left: 0.4cm
     photo_space_right: 0.4cm
-    space_below_name: 0.4cm
+    space_below_name: 0.3cm
     space_below_headline: 0.4cm
-    space_below_connections: 0.4cm
+    space_below_connections: 0.25cm
 
 locale:
   language: english
